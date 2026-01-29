@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Quản lý sách theo mức độ yêu thích của người mượn</h1>
+
+    <script>
+        let bookName = prompt("Tên sách");
+        let userName = prompt("Tên người mượn");
+        let favorite_level = prompt("Mức độ yêu thích (1-5)");
+        console.log("Tên sách:",bookName);
+        
+
+        if (favorite_level==5 || favorite_level==4) {
+            console.log("Đây là cuốn sách yêu thích của bạn,hãy đọc ngay!");
+            
+        } else if (favorite_level==3){
+            console.log("Sahcs này khá ổn,có thể mượn");
+            
+        }else if(favorite_level==2 ||favorite_level ==1){
+            console.log("Sahcs này bạn có thể cân nhắc mượn lại sau");
+            
+        }else{
+            console.log("Mức độ yêu thích ko hợp lệ");
+            
+        }
+    </script>
+</body>
+</html>

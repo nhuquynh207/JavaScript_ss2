@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Quản lý sách và các yêu cầu mượn sách trong thư viện</h1>
+    <script>
+        let bookName = prompt("Tên sách");
+        let userName = prompt("Tên người mượn")
+        let statusBook = prompt("Tình trạng sách (có sẵn/đã mượn/không có sẵn)");
+        let day = Number(prompt("Số ngày mượn"));
+        let cardLib = prompt("Thẻ thư viện (có/không)");
+
+        cardLib=cardLib.toLowerCase();
+        statusBook = statusBook.toLowerCase();
+
+        console.log("Tên sách:",bookName);
+        
+        if (statusBook=="có sẵn" ) {
+            if (cardLib=="có") {
+                console.log("Chúc mừng, bạn có thể mượn sách này");
+                
+            } else {
+                console.log("Bạn chưa có thẻ thư viện");
+                
+            }
+            
+        } else if (statusBook=="đã mượn" && day<=30){
+            if (cardLib=="có") {
+                console.log("Sách đang được mượn,vui lòng đợi đến khi sách được trả lại");
+                
+            } else {
+                console.log("Bạn không thể mượn sách nếu không có thẻ thư viện");
+                
+            }
+               
+        } else if(statusBook=="không có sẵn"){
+            console.log("Sách này hiện tại không có sẵn trong thư viện, bạn có thể đăng ký mượn sau");
+            
+        }else{
+            console.log("Thông tin không hợp lệ,vui lòng nhập lại");
+            
+        }
+    </script>
+</body>
+</html>
